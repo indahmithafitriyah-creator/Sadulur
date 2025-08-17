@@ -1,0 +1,7 @@
+{
+  "name": "sadulur-project",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
